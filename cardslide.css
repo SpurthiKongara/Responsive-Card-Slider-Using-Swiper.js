@@ -1,0 +1,89 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Lobster&family=Merienda:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sarabun:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat",sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh ;
+    background: url(https://images6.alphacoders.com/606/thumb-1920-606928.jpg);
+}
+
+.slider{
+    overflow:hidden;
+    max-width:900px;
+    margin: 0 70px 55px;
+    height: 400px;
+}
+
+.clist .citem{
+    color: azure;
+    background-color: rgba(225,225,225,0.2);
+    
+    border-radius: 8px;
+    padding:35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:column ;
+    border:1px solid rgba(225,225,225,0.5);
+    backdrop-filter: blur(30px);
+
+   
+}
+
+.clist .citem .pic{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:2px solid #fff;
+    margin-bottom:40px;
+    padding: 7px;
+   
+}
+
+.clist .citem .para{
+    font-size:1.15rem;
+    color:#e3e3e3;
+    font-weight: 500;
+    margin: 14px  0  14px;
+    
+    
+}
+
+.clist .citem .mess_but{
+    font-size:1.25rem;
+   color:#030728;
+   padding:10px 35px;
+   border-radius:6px;
+   transition: 0.9s ease;
+}
+
+.clist .citem .mess_but:hover{
+    background-color: #514842;
+    border:2px solid #c9c3bf;
+    color:rgb(219, 212, 212);
+}
+
+
+.slider .swiper-pagination-bullet{
+    background:#fff;
+    height:15px;
+    width:15px;
+}
+
+
+
+
+
+
+
+
